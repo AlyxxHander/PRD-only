@@ -4,7 +4,19 @@ Dokumen ini mencatat seluruh pembaruan, perbaikan bug, dan perubahan penting dal
 
 ---
 
-## [v1.3] - 2026-11-28
+## [v1.2.2] - 2026-11-29
+
+### Changes
+
+- Melakukan reformat versi changes `v1.3` menjadi `v1.2.1`.
+- Menambahkan konfigurasi Vercel serverless deployment
+  - Membuat file `.vercelignore`.
+  - Membuat file `vercel.json`.
+  - Membuat file `api/index.php`.
+
+---
+
+## [v1.2.1] - 2026-11-28
 
 ### Changes
 
